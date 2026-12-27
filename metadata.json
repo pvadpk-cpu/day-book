@@ -1,0 +1,6 @@
+{
+  "name": "Daybook",
+  "description": "A warm paper-inspired diary and calendar journal with rich-text entries, scheduled reminders, in-app and browser alerts, .ics calendar export, and local JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
